@@ -8,8 +8,8 @@ What the study did
 
 The work ran in two stages. The model's job in both was to find passages for each term, assign a sense, quote the Latin, and explain its reasoning.
 
-	Stage 1	Stage 2
-Source	Latin Library (thelatinlibrary.com), pages read during the chat	Perseus Digital Library TEI/EpiDoc XML files uploaded to the chat
+	
+Stage 1 ran the Source	Latin Library (thelatinlibrary.com), pages read during the chat	Perseus Digital Library TEI/EpiDoc XML files uploaded to the chat
 Authors at first	Plautus, Cato the Elder, Cicero	Plautus in batch 1, then further authors up to batch 16
 Search	No script. The model read pages and search snippets.	Parsed text and a regex search per term
 Verification	No scripted check	Every quoted string and reference checked against the XML
