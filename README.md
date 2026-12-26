@@ -20,22 +20,36 @@ Repository contents
 Data
 File	Description
 Claud - latin_word_study_master.xlsx	The master dataset. One row per term sense per batch of texts, with the columns Term, Base Line Meaning, Model Output, Model Reasoning, Author, Passage Text and Latin Period. It also has coverage tabs (Cov - …) and a Notes & Verification tab.
+
 Latin_Sociopolitical_Lexicon.xlsx	The lexicon of terms with core glosses used in the project. See the note on baselines below.
 reconstructed_hit_table_batch16.txt	Hit counts per term from re-running the reconstructed parser and search on the batch-16 files.
+
 Prompts and logs
+
 File or folder	Description
+
 Claud Request and Response Code/	The model's recorded requests and responses, including the first-pass Plautus scripts as logged.
+
 Latin_word_study_prompt_conversation_with_timestamps.docx	The prompts I gave over the course of the work, with dates I added for my own messages. The dates under the model's replies were removed because they were not recorded.
+
 latin_study_methodology.md	The full technical write-up: what each stage did, which parts are deterministic and which are model judgement, and a list of points that need checking against the record. Read this before relying on any figure.
+
 Code (Stage 2, batch 16 pipeline)
 File	Role	Status
 01_parse_perseus.py	Parses the XML into units (a verse line or prose section) with author, work, reference and normalised text	Reconstructed
+
 02_concordance.py	Runs one regex per term over the normalised text and counts matching units	Reconstructed
+
 03_dump_contexts.py	Selects the passages the model reads: all hits if there are 14 or fewer, otherwise about 16 evenly spaced across the works	Verbatim copy of what ran
+
 04_row_helper.py	Helper the model used to write each result row	Verbatim copy of what ran
+
 05_verify_quotes.py	Checks that every quoted Latin string and reference exists in the XML	Verbatim copy of what ran
+
 06_build_workbook.py	Copies passage text from the XML into the workbook and updates the coverage tabs	Verbatim, but not runnable on its own
+
 compare_to_recorded_counts.py	Compares the reconstructed counts with those recorded in the batch-16 run	Helper written afterwards
+
 run_parse_batch16.sh	Runs the parse step on the batch-16 files	Helper written afterwards
 
 "Reconstructed" means the original script was not saved, so I rebuilt it from the logged behaviour. The reconstructed parser reproduces batch 16's unit counts exactly (1,859 units). The reconstructed concordance matches 31 of 51 recorded term counts, so its patterns differ from the originals for the other 20. The first-pass Plautus scripts (parse.py, conc.py, show.py) are copies of the code in the recorded log, and conc.py reproduces all 51 logged hit counts.
