@@ -1,0 +1,51 @@
+peregrinus                     24  6 5 0 4 1 1 0 2 1 1 2 1
+alienus                       104  8 7 4 8 11 5 6 27 2 4 14 8
+hostis                         68  2 18 4 5 5 0 9 17 1 2 3 2
+hospes / hospita               12  4 2 0 0 2 0 0 2 0 0 1 1
+advena                          1  0 1 0 0 0 0 0 0 0 0 0 0
+barbarus                       17  4 2 0 1 1 1 1 5 1 0 0 1
+Graecus / Graeculus            27  1 11 3 4 1 1 0 4 0 0 2 0
+Poenus / Punicus                7  1 1 0 2 1 0 0 2 0 0 0 0
+Syrus / Syriacus                8  0 3 0 0 3 0 0 2 0 0 0 0
+Gallus                         12  5 3 0 2 0 0 0 1 0 0 0 1
+Germanus                       13  2 1 0 1 2 3 0 3 0 1 0 0
+Iudaeus                        27  1 25 1 0 0 0 0 0 0 0 0 0
+provincialis                    1  0 0 0 1 0 0 0 0 0 0 0 0
+civis                          69  8 16 2 5 6 2 3 14 2 1 9 1
+socius                          6  1 4 0 0 0 0 0 1 0 0 0 0
+plebs / plebeius               11  2 1 0 1 0 2 1 3 0 1 0 0
+populus                        73  7 8 4 10 6 1 4 18 2 1 6 6
+vulgus                         32  3 9 0 3 1 1 3 7 0 1 2 2
+servus / ancilla               46  3 3 6 3 0 0 5 18 0 0 4 4
+libertus / libertinus           3  0 1 0 0 0 0 0 1 0 0 0 1
+ingenuus                        4  1 0 0 0 0 0 1 0 0 0 0 2
+novus homo                      1  0 0 0 0 0 1 0 0 0 0 0 0
+optimates / populares           0  0 0 0 0 0 0 0 0 0 0 0 0
+tyrannus                       17  1 5 0 1 2 0 0 5 0 0 3 0
+rex                            51  2 5 2 0 3 2 5 27 0 1 3 1
+princeps                       42  3 17 2 2 5 9 1 2 0 0 1 0
+dominus                        64  17 14 9 0 3 0 6 8 0 0 4 3
+erus / herus (comparison)       8  1 1 0 1 0 1 0 1 0 0 0 3
+christianus                   139  8 118 13 0 0 0 0 0 0 0 0 0
+paganus                         1  1 0 0 0 0 0 0 0 0 0 0 0
+gentilis                        2  1 1 0 0 0 0 0 0 0 0 0 0
+superstitio                    24  4 7 6 1 3 2 0 0 0 0 1 0
+religio                        51  7 37 3 2 0 0 0 0 0 0 2 0
+impius / pius                  43  5 15 5 8 2 6 0 2 0 0 0 0
+haereticus                      2  2 0 0 0 0 0 0 0 0 0 0 0
+sacrilegus                     15  2 10 0 0 0 0 1 1 0 0 0 1
+mulier                         10  1 4 2 0 1 0 1 1 0 0 0 0
+femina                         34  0 5 2 9 10 0 1 7 0 0 0 0
+virago                          0  0 0 0 0 0 0 0 0 0 0 0 0
+matrona                         3  0 2 0 0 0 0 0 1 0 0 0 0
+meretrix                        3  1 2 0 0 0 0 0 0 0 0 0 0
+virgo                          13  0 5 2 1 1 0 1 0 1 1 1 0
+virtus                        142  10 9 0 15 6 4 11 19 4 12 11 41
+libertas                       43  1 4 1 1 6 0 4 10 1 2 5 8
+servitus                       25  2 2 0 0 3 1 0 9 0 0 2 6
+luxuria                        34  2 2 1 6 2 0 0 10 0 0 5 6
+mollities                      38  3 0 1 2 2 1 3 12 0 4 5 5
+avaritia                       20  0 1 0 3 1 0 2 8 1 1 2 1
+superbia                       33  9 2 1 0 1 2 6 8 0 0 2 2
+clementia                      12  3 0 0 0 0 5 0 4 0 0 0 0
+fides                         107  13 45 9 4 3 4 4 9 0 2 13 1
